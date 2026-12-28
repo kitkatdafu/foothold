@@ -1,0 +1,32 @@
+:root {
+    color-scheme: light dark;
+    --desk: light-dark(#e8edf1, #1d242a);
+    --ink: light-dark(#17212b, #e9eff3);
+    --soft: light-dark(#51606e, #a3b1bc);
+}
+* { box-sizing: border-box; -webkit-user-select: none; cursor: default; }
+html, body { height: 100%; }
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 0;
+    padding: 0 44px;
+    background: var(--desk);
+    color: var(--ink);
+    font: 14px/1.5 -apple-system, system-ui, sans-serif;
+}
+img { margin-left: -4px; }
+h1 { margin: 14px 0 6px; font: 600 25px/1.2 ui-serif, "New York", serif; letter-spacing: -.01em; }
+p { margin: 0 0 20px; color: var(--soft); }
+button {
+    padding: 7px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: #0b6e5f;
+    color: #fff;
+    font: 600 13px/1.4 -apple-system, system-ui, sans-serif;
+}
+button:active { background: #09594d; }
+button:focus-visible { outline: 2px solid #2f9f8b; outline-offset: 2px; }

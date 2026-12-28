@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Foothold</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <label class="power" for="on">
+    <span>
+      <strong id="site">Foothold</strong>
+      <small id="status" role="status">Checking this page</small>
+    </span>
+    <input type="checkbox" role="switch" id="on" disabled aria-describedby="status">
+  </label>
+
+  <div class="page" id="page" aria-hidden="true">
+    <p id="sample">Reading a complicated article is easier when every word offers a place to land. Look away, return, and continue.</p>
+    <div class="band" id="band"></div>
+  </div>
+
+  <form id="form">
+    <section>
+      <label class="row"><span>Bold beginnings</span><input type="checkbox" role="switch" name="starts"></label>
+    </section>
+
+    <section>
+      <label class="row"><span>Line focus</span><input type="checkbox" role="switch" name="focus"></label>
+      <fieldset class="segments" data-for="focus">
+        <legend>Lines in focus</legend>
+        <label><input type="radio" name="lines" value="1"><span>1 line</span></label>
+        <label><input type="radio" name="lines" value="3"><span>3 lines</span></label>
+        <label><input type="radio" name="lines" value="5"><span>5 lines</span></label>
+      </fieldset>
+    </section>
+  </form>
+
+  <section class="auto">
+    <div class="row" id="auto-label">Turn on automatically</div>
+    <div class="segments" role="radiogroup" aria-labelledby="auto-label" id="auto">
+      <label><input type="radio" name="auto" value="never"><span>Never</span></label>
+      <label><input type="radio" name="auto" value="site"><span>This site</span></label>
+      <label><input type="radio" name="auto" value="every"><span>Every site</span></label>
+    </div>
+    <p class="note" id="note" hidden>Safari will ask you to allow Foothold on each site, or on all of them at once.</p>
+  </section>
+
+  <script src="patterns.js"></script>
+  <script src="engine.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
