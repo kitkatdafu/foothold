@@ -41,3 +41,8 @@ in Xcode, choose your Apple ID team for both targets, and run it from there.
 - `Foothold/`: the Mac app that carries the extension
 - `tools/icons.swift`: draws every icon size
 - `tests/`: run with `node --test tests/*.mjs`
+
+## License
+
+MIT. See `LICENSE`. The hyphenation patterns in `extension/patterns.js` are
+copyright Gerard D.C. Kuiken and carry their own notice at the top of that file.
