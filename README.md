@@ -7,9 +7,20 @@ A Safari extension that makes long pages easier to read.
 
 Everything runs on your Mac. Foothold makes no network requests and collects nothing.
 
-## Install
+## Try it (no Xcode needed)
 
-You need macOS 14 or later, Safari 17.4 or later, and Xcode (built and tested with Xcode 27).
+You need Safari 17.4 or later on a Mac.
+
+1. Download `foothold-1.1.0.zip` from the [latest release](https://github.com/kitkatdafu/foothold/releases/latest).
+2. In Safari, open Settings > Advanced and tick "Show features for web developers".
+3. In Settings > Developer, click "Add Temporary Extension..." and choose the zip. If Safari unzipped it for you, choose the folder instead.
+4. Open an article and click the Foothold button in the toolbar.
+
+Safari removes temporary extensions after 24 hours or when it quits. To use Foothold again, repeat step 3.
+
+## Build it yourself
+
+You need macOS 14 or later and Xcode (built and tested with Xcode 27).
 
 1. Download and build it. The Foothold app opens when the build finishes.
 
@@ -23,8 +34,7 @@ You need macOS 14 or later, Safari 17.4 or later, and Xcode (built and tested wi
 3. In Settings > Developer, tick "Allow unsigned extensions".
 4. In Settings > Extensions, tick Foothold.
 
-Safari forgets step 3 whenever it quits. To avoid that, open `Foothold/Foothold.xcodeproj`
-in Xcode, choose your Apple ID team for both targets, and run it from there.
+The extension stays installed, but Safari turns off "Allow unsigned extensions" whenever it quits, so repeat step 3 the next time you open it.
 
 ## Shortcuts
 
